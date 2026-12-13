@@ -1,7 +1,7 @@
 #!/usr/bin/env kotlin
 
 @file:Repository("https://repo1.maven.org/maven2/")
-@file:DependsOn("org.jetbrains.kotlinx:kotlinx-html-jvm:0.11.0")
+@file:DependsOn("org.jetbrains.kotlinx:kotlinx-html-jvm:0.12.0")
 
 import Group.*
 import Type.*
