@@ -188,11 +188,11 @@ createHTML().measureTime().run {
         }
     }
 }.let {
-    println("Generated in ${it.time} ms")
+    println("Generated in ${it.duration.inWholeMilliseconds} ms")
     with(Path("README.md")) {
         writeText(
             readText().replace("""(<!--region-->)(.*?)(<!--endregion-->)""".toRegex(DOT_MATCHES_ALL)) { match ->
-                match.destructured.let { (start, _, end) -> "$start\n${it.result}$end" }
+                match.destructured.let { (start, _, end) -> "$start\n${it.value}$end" }
             },
         )
     }
